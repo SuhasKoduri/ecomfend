@@ -15,9 +15,12 @@ const Login = () => {
   let login = () => {
     axios.post("https://ecombkend.onrender.com/login", data).then((res) => {
       setMsg(res.data.msg)
-      obj.stateUpd(res.data)
-      Cookies.set("lg", JSON.stringify(res.data))
-      if (res.data.token !== "") navigate("/")
+      if(res.data.token)
+      {
+        obj.stateUpd(res.data)
+        Cookies.set("lg", JSON.stringify(res.data))
+        navigate("/")
+      }
     })
   }
 
