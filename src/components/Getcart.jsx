@@ -36,7 +36,7 @@ console.log(data);
       <div className="getcart-items">
         {data.map((prod) => (
           <div className="cart-item" key={prod._id}>
-            <img src={`https://ecombkend.onrender.com/${prod.img}`} alt={prod.title} />
+            <img src={prod.img} alt={prod.title} />
             <div className="details">
             <h3>{prod.title}</h3>
             <h5>₹{prod.price}</h5>
