@@ -52,7 +52,7 @@ useEffect(() => {
       <div className="km-product-detail">
         {/* Product Image */}
         <div className="km-img-wrapper">
-          <img className="km-img" src={`https://ecombkend.onrender.com/${data.img}`} alt={data.title} />
+          <img className="km-img" src={data.img} alt={data.title} />
         </div>
 
         {/* Product Info */}

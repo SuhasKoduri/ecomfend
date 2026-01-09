@@ -113,7 +113,7 @@ const Home = () => {
             <div className="product-img-wrapper">
               <img
                 className="product-img"
-                src={`https://ecombkend.onrender.com/${prod.img}`}
+                src={prod.img}
                 alt={prod.title}
               />
             </div>
